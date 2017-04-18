@@ -1,14 +1,14 @@
-**Instagram**
+**Instagram**  
 http://instagram.com/radicalnetworks  
 u: info@radicalnetworks.org  
 p: R@@0n3wrks  
 
-**Twitter**
+**Twitter**  
 https://twitter.com/radnetworks
 u: info@radicalnetworks.org  
 p: kP93W*p4 
 
-**Emails**
+**Emails**  
 info@radicalnetworks.org  
 C@{EBqjGuU9]
 
