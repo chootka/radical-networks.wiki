@@ -14,3 +14,7 @@ C@{EBqjGuU9]
 
 proposals@radicalnetworks.org  
 pY[k$6?d3eQA
+
+**Kickstarter**  
+u: sarah@radicalnetworks.org  
+p: c9K2x(#XHWSd
