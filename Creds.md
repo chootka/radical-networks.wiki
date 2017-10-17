@@ -17,4 +17,8 @@ pY[k$6?d3eQA
 
 **Kickstarter**  
 u: sarah@radicalnetworks.org  
-p: c9K2x(#XHWSd
+p: c9K2x(#XHWSd  
+
+**Eventbrite**  
+u: social@chootka.com  
+p: kP93W*p4  
